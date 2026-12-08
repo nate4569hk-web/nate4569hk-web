@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Nate
 
-<!--
-**nate4569hk-web/nate4569hk-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pre-sales solution engineer for mobile robotics (AMR/AGV) in warehouse automation. I read customer requirements, select robot models, calculate takt and fleet size, and produce proposals and technical answers for European integrators and end customers — in Chinese, English and French.
 
-Here are some ideas to get you started:
+## Building in public
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[logistics-automation-explainer](https://github.com/nate4569hk-web/logistics-automation-explainer)** — a trilingual (ZH/EN/FR) animated explainer channel on warehouse robotics: AMR vs AGV, goods-to-person, climbing robots, sortation and fleet sizing. All visuals self-made, no copyrighted footage.
+
+## About me
+
+- Domain expert, not a professional software developer — I build with AI tools
+- Primary sources first: manuals, standards, certifications, drawings
+- Follow the build on X: [@Nate4569hk](https://x.com/Nate4569hk)
